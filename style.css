@@ -24,6 +24,12 @@ label {
     cursor: pointer;
 }
 
+.circle {
+    height: 160px;
+    width: 160px;
+    border-radius: 99px;
+    background: white;
+}
 svg {
     width: 80px;
 }
